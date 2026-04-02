@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Depois da Escola | Seu futuro sem pressão</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/sisifo.png" type="image/x-icon">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- INTRO SPLASH -->
+    <div id="introOverlay" class="intro-overlay">
+        <div class="intro-message">Você realmente está vivendo ou apenas existindo?</div>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div id="mainContent" class="main-content hidden">
+        <header class="site-header">
+            <div class="container header-container">
+                <div class="logo">
+                    <i class="fa-solid fa-hourglass"></i>
+                    <span class="logo-text">Depois da Escola</span>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#pensamentos" class="nav-link"><i class="fas fa-brain"></i> Pensamentos</a></li>
+                        <li><a href="#neurociencia" class="nav-link"><i class="fas fa-microscope"></i> Entenda</a></li>
+                        <li><a href="#filosofia" class="nav-link"><i class="fas fa-feather-alt"></i> Filosofia</a></li>
+                        <li><a href="#quiz" class="nav-link"><i class="fas fa-question-circle"></i> Quiz</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropdown-toggle"><i class="fas fa-ellipsis-h"></i> Mais <i class="fas fa-chevron-down"></i></a>
+                            <ul class="dropdown-menu">
+                                <li><a href="#realidade" class="nav-link"><i class="fas fa-chart-line"></i> Realidade</a></li>
+                                <li><a href="#recursos" class="nav-link"><i class="fas fa-tools"></i> Recursos</a></li>
+                                <li><a href="#temporeflexao" class="nav-link"><i class="fas fa-hourglass-half"></i> Tempo</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-btn" id="mobileMenuBtn"><i class="fas fa-bars"></i></button>
+            </div>
+        </header>
+
+        <!-- CARROSSEL -->
+        <section class="carousel-section">
+            <div class="carousel-container">
+                <div class="carousel-slides" id="carouselSlides">
+                    <div class="carousel-slide active">
+                        <img src="img/guts2.jpg" alt="Jovem pensando">
+                        <div class="carousel-caption">
+                            <h2>O futuro não é uma linha reta</h2>
+                            <p>Cada escolha é um passo, não uma sentença.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="img/image.png" alt="Grupo de jovens" loading="lazy">
+                        <div class="carousel-caption">
+                            <h2>Você não está sozinho(a)</h2>
+                            <p>Milhares de jovens brasileiros compartilham da mesma dúvida.</p>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="img/horiz.jpg" alt="Estudando" loading="lazy">
+                        <div class="carousel-caption">
+                            <h2>O autoconhecimento é o primeiro passo</h2>
+                            <p>Explore, experimente, descubra seus interesses.</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn prev" id="carouselPrev"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-btn next" id="carouselNext"><i class="fas fa-chevron-right"></i></button>
+                <div class="carousel-indicators" id="carouselIndicators"></div>
+            </div>
+        </section>
+
+        <main>
+            <div class="container">
+                <!-- SEÇÃO PENSAMENTOS -->
+                <section id="pensamentos" class="card thoughts-section">
+                    <h2><i class="fas fa-comment-dots"></i> Você já teve algum pensamento assim?</h2>
+                    <div class="thoughts-grid">
+                        <div class="thought-card">
+                            <i class="fas fa-frown-open thought-icon"></i>
+                            <p>"E se eu escolher a faculdade errada e perder anos da minha vida?"</p>
+                        </div>
+                        <div class="thought-card">
+                            <i class="fas fa-user-slash thought-icon"></i>
+                            <p>"Todo mundo já sabe o que quer, menos eu. O que tem de errado comigo?"</p>
+                        </div>
+                        <div class="thought-card">
+                            <i class="fas fa-chart-line thought-icon"></i>
+                            <p>"Meus pais esperam que eu siga uma profissão que dá dinheiro, mas não é o que eu gosto."</p>
+                        </div>
+                        <div class="thought-card">
+                            <i class="fas fa-hourglass-start thought-icon"></i>
+                            <p>"Sinto que estou atrasado(a) e nunca vou conseguir alcançar meus sonhos."</p>
+                        </div>
+                        <div class="thought-card">
+                            <i class="fas fa-theater-masks thought-icon"></i>
+                            <p>"Tenho vários interesses, mas nenhum parece ser 'sério' o bastante para uma carreira."</p>
+                        </div>
+                        <div class="thought-card">
+                            <i class="fas fa-mobile-alt thought-icon"></i>
+                            <p>"Passo tanto tempo nas redes sociais que sinto que estou perdendo oportunidades de me conhecer."</p>
+                        </div>
+                    </div>
+                    <div class="thoughts-explanation">
+                        <h3><i class="fas fa-question-circle"></i> Por que esses pensamentos são tão comuns?</h3>
+                        <p>Esses sentimentos não são falhas de caráter, são respostas naturais a um momento de transição. A pressão social, a comparação nas redes sociais e a própria imaturidade do cérebro (que ainda está desenvolvendo o córtex pré-frontal) contribuem para essa sensação de vazio e urgência. Além disso, vivemos em uma cultura que muitas vezes valoriza a certeza imediata, ignorando que o autoconhecimento é um processo contínuo.</p>
+                        <h3><i class="fas fa-lightbulb"></i> Como lidar com isso?</h3>
+                        <ul>
+                            <li><i class="fas fa-ban"></i> <strong>Pare de se comparar:</strong> Cada pessoa tem seu tempo. O sucesso não é uma corrida.</li>
+                            <li><i class="fas fa-flask"></i> <strong>Experimente:</strong> Faça cursos livres, trabalhos voluntários, converse com profissionais de áreas diferentes.</li>
+                            <li><i class="fas fa-clock"></i> <strong>Limite o tempo em redes sociais:</strong> Redirecione esse tempo para atividades que promovem autoconhecimento.</li>
+                            <li><i class="fas fa-comments"></i> <strong>Converse sobre suas dúvidas:</strong> Falar com amigos, familiares ou um orientador profissional alivia a sensação de isolamento.</li>
+                            <li><i class="fas fa-hand-peace"></i> <strong>Aceite a incerteza:</strong> É normal não ter todas as respostas. O importante é dar pequenos passos.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- NEUROCIÊNCIA -->
+                <section id="neurociencia" class="card intro-section">
+                    <h2><i class="fas fa-brain"></i> O que acontece na sua cabeça quando pensa no futuro?</h2>
+                    <p>Você não está sozinho(a). A angústia de escolher uma profissão, a pressão familiar e a sensação de estar "atrasado" são experiências compartilhadas por milhares de jovens brasileiros.</p>
+                    <p>Estudos de neurociência mostram que o cérebro adolescente ainda está desenvolvendo o córtex pré-frontal – a área responsável pelo planejamento de longo prazo e tomada de decisão. Até os 24-25 anos, é natural sentir dificuldade em visualizar um caminho único e definitivo.</p>
+                    <div class="highlight">
+                        <p><i class="fas fa-database"></i> <strong>Dado importante:</strong> Pesquisas da Universidade de São Paulo indicam que cerca de 70% dos jovens entre 18 e 24 anos já mudaram de ideia sobre a carreira pelo menos uma vez. Isso não é indecisão patológica, é parte do amadurecimento.</p>
+                    </div>
+                </section>
+
+                <!-- REALIDADE BRASILEIRA -->
+                <section id="realidade" class="card reality-section">
+                    <h2><i class="fas fa-chart-simple"></i> Como estamos no Brasil?</h2>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-number">33%</div>
+                            <p>dos jovens de 18 a 24 anos não estudam nem trabalham (IBGE, 2023)</p>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">60%</div>
+                            <p>dos estudantes do ensino médio sentem ansiedade ao pensar no futuro (Datafolha)</p>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-number">1,2 mi</div>
+                            <p>jovens abandonaram a faculdade no primeiro ano nos últimos 5 anos (MEC)</p>
+                        </div>
+                    </div>
+                    <p class="stats-note">Esses números não mostram "fracasso", mostram que o sistema precisa ser mais flexível. Escolher não é um ato único, é um processo.</p>
+                </section>
+
+                <!-- FILOSOFIA -->
+                <section id="filosofia" class="card philosophy-section">
+                    <h2><i class="fas fa-feather-alt"></i> O que os estoicos já sabiam sobre a incerteza</h2>
+                    <div class="philosophy-quote">
+                        <i class="fas fa-quote-left"></i>
+                        <p>"Não é o que acontece com você, mas como você reage a isso que importa."</p>
+                        <span>— Epicteto</span>
+                    </div>
+                    <p>Você não pode controlar a pressão da família, o mercado de trabalho ou o que seus amigos vão fazer. Mas <strong>pode controlar</strong> suas próprias ações, pensamentos e escolhas.</p>
+                    <div class="philosophy-controls">
+                        <div class="control-box">
+                            <i class="fas fa-check-circle"></i>
+                            <h4>Está sob seu controle</h4>
+                            <ul>
+                                <li>Como você estuda hoje</li>
+                                <li>Que pequeno passo dá amanhã</li>
+                                <li>Se permite errar e tentar de novo</li>
+                                <li>Se usa o tempo com o que realmente importa</li>
+                            </ul>
+                        </div>
+                        <div class="control-box out-control">
+                            <i class="fas fa-times-circle"></i>
+                            <h4>Não está sob seu controle</h4>
+                            <ul>
+                                <li>A opinião dos outros sobre sua escolha</li>
+                                <li>O mercado de trabalho daqui a 5 anos</li>
+                                <li>O que seus amigos estão fazendo</li>
+                                <li>O passado ou o futuro distante</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <p class="philosophy-message">O vazio que você sente não é um defeito. É um convite para parar de viver no automático e começar a escolher, por menor que seja a escolha. O estoicismo não promete respostas fáceis, mas oferece uma âncora: <strong>foque no que depende de você, aceite o resto, e siga em frente.</strong></p>
+                    <div class="highlight">
+                        <i class="fas fa-pause-circle"></i> <strong>Exercício mental:</strong> Neste momento, liste três coisas que estão sob seu controle. Agora, liste três que não estão. Concentre-se nas primeiras.
+                    </div>
+                </section>
+
+                <!-- RECURSOS PRÁTICOS -->
+                <section id="recursos" class="card resources-section">
+                    <h2><i class="fas fa-toolbox"></i> Ferramentas para organizar ideias e estudos</h2>
+                    <div class="resources-grid">
+                        <div class="resource-card">
+                            <h3><i class="fas fa-mobile-alt"></i> Apps de organização</h3>
+                            <ul>
+                                <li><strong>Notion</strong> – Crie seu próprio sistema de metas, notas e planejamento.</li>
+                                <li><strong>Trello</strong> – Organize tarefas por quadros (ótimo para visualizar projetos).</li>
+                                <li><strong>Forest</strong> – Mantém o foco nos estudos com gamificação.</li>
+                            </ul>
+                        </div>
+                        <div class="resource-card">
+                            <h3><i class="fas fa-book-open"></i> Metodologias de estudo</h3>
+                            <ul>
+                                <li><strong>Pomodoro</strong> – 25 minutos de foco, 5 de pausa. Ajuda a evitar sobrecarga.</li>
+                                <li><strong>Mapas mentais</strong> – Organize visualmente ideias complexas.</li>
+                                <li><strong>Revisão espaçada</strong> – Revise conteúdos em intervalos crescentes para fixar melhor.</li>
+                            </ul>
+                        </div>
+                        <div class="resource-card">
+                            <h3><i class="fas fa-globe"></i> Sites úteis</h3>
+                            <ul>
+                                <li><strong>Khan Academy</strong> – Conteúdo gratuito de diversas áreas.</li>
+                                <li><strong>Me Salva!</strong> – Vídeos e exercícios para vestibulares.</li>
+                                <li><strong>Coursera</strong> – Cursos de universidades (muitos gratuitos).</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- REFLEXÃO SOBRE O TEMPO -->
+                <section id="temporeflexao" class="card time-reflection">
+                    <h2><i class="fas fa-hourglass-half"></i> E se você usasse seu tempo de outra forma?</h2>
+                    <div class="time-stats">
+                        <div class="time-spent">
+                            <span class="big-number">2h21</span>
+                            <p>é o tempo médio que passamos <br> rolando o feed nas redes sociais por dia</p>
+                            <span class="minutes-detail">(141 minutos)</span>
+                        </div>
+                        <div class="time-alternatives">
+                            <h3>Com esse tempo, você poderia...</h3>
+                            <div class="alternatives-grid">
+                                <div class="alt-item"><span class="alt-time">5 min</span> <i class="fas fa-pen-fancy"></i> escrevendo seus pensamentos e ideias</div>
+                                <div class="alt-item"><span class="alt-time">7 min</span> <i class="fas fa-spa"></i> alongando seu corpo</div>
+                                <div class="alt-item"><span class="alt-time">12 min</span> <i class="fas fa-book"></i> lendo um livro que você tinha desistido de ler</div>
+                                <div class="alt-item"><span class="alt-time">1 min</span> <i class="fas fa-heart"></i> abraçando alguém que você ama de verdade</div>
+                                <div class="alt-item"><span class="alt-time">20 min</span> <i class="fas fa-cloud-sun"></i> caminhando e vendo um pouco o céu</div>
+                                <div class="alt-item"><span class="alt-time">3 min</span> <i class="fas fa-paw"></i> fazendo carinho e dando atenção pro seu pet</div>
+                            </div>
+                            <div class="time-left">
+                                <p><strong>E ainda assim você teria</strong></p>
+                                <div class="time-left-number">1h33m <span>sobrando</span></div>
+                                <p>pra fazer o que quiser</p>
+                                <small>Reflexão inspirada em @acordejaa</small>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- QUIZ -->
+                <section id="quiz" class="card quiz-extra-section quiz-light">
+                    <h2><i class="fas fa-compass"></i> Bônus: Descubra caminhos que combinam com você</h2>
+                    <p>Responda algumas perguntas rápidas e veja sugestões de áreas profissionais (incluindo alternativas sem faculdade).</p>
+                    <button id="showQuizBtn" class="btn btn-primary"><i class="fas fa-play"></i> Abrir quiz</button>
+
+                    <div id="quizContainer" class="quiz-container hidden">
+                        <div class="quiz-header">
+                            <span id="questionCounter">Pergunta 1 de <span id="totalQuestions"></span></span>
+                            <div class="progress-bar"><div id="progressFill" class="progress-fill"></div></div>
+                        </div>
+                        <div id="quizContent"></div>
+                        <div class="quiz-navigation">
+                            <button id="prevBtn" class="btn btn-secondary" disabled><i class="fas fa-arrow-left"></i> Anterior</button>
+                            <button id="nextBtn" class="btn btn-primary">Próxima <i class="fas fa-arrow-right"></i></button>
+                        </div>
+                    </div>
+
+                    <div id="quizResultArea" class="result-container hidden">
+                        <div class="result-card">
+                            <h3><i class="fas fa-map-marked-alt"></i> Seus caminhos possíveis</h3>
+                            <div id="resultContent"></div>
+                            <button id="restartQuizBtn" class="btn btn-secondary"><i class="fas fa-redo-alt"></i> Refazer quiz</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <footer>
+            <div class="container">
+                <p><i class="fas fa-school"></i> Projeto escolar – Informação, acolhimento e ferramentas para construir seu futuro no seu tempo.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
